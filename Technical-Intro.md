@@ -1,0 +1,1 @@
+Since Brief Finite Element DOT NET (BFE) is implemented with C#, any thing in it is represented as an object. Examples are elements, Forces, Displacements etc.
