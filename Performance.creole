@@ -23,13 +23,13 @@ Benchmark with Tetrahedral Element:
 | 15x15x15 | 13720 | 9450 | 0.98 sec|0.95 sec| 5.9 sec | 0.61 sec|
 
 
-* *Grid Size*: Size of grid structure being analyzed
-* *Elm. Count*: Count of frame elements used in structure
-* *Free DoFs*: Count of free DoFs in structure
-* *CG First time*: Time taken by Conjugate Gradient solver for analyzing structure for first time
-* *CG Addition*: Time taken by Conjugate Gradient solver for analyzing structure for load cases after structure is analyzed once for another load case
-* *Chol First Time*: Time taken by Cholesky solver solver for analyzing structure for first time
-* *Chol Addition*: Time taken by Cholesky solver for analyzing structure for load cases after structure is analyzed once for for another load case
+* **Grid Size**: Size of grid structure being analyzed
+* **Elm. Count**: Count of frame elements used in structure
+* **Free DoFs**: Count of free DoFs in structure
+* **CG First time**: Time taken by Conjugate Gradient solver for analyzing structure for first time
+* **CG Addition**: Time taken by Conjugate Gradient solver for analyzing structure for load cases after structure is analyzed once for another load case
+* **Chol First Time***: Time taken by Cholesky solver solver for analyzing structure for first time
+* **Chol Addition**: Time taken by Cholesky solver for analyzing structure for load cases after structure is analyzed once for for another load case
 For more information on difference between solvers look at [Solvers Available in BriefFiniteElement.NET]
 
 This is the example form of uniform 3D grids which consist of only frame elements:
