@@ -25,18 +25,18 @@ In overal this is comparison table of two solvers:
 
 Cholesky Solver (Direct Solver)
 * pros:
-* * More accuracy
-* * Once the structure is analyzed for a load case (once the stiffness matrix factorized) a negligible time is needed for analyzing structure for another load case
+  * More accuracy
+  * Once the structure is analyzed for a load case (once the stiffness matrix factorized) a negligible time is needed for analyzing structure for another load case
 * cons:
-* * Slower than iterative solver
-* * More memory and computational cost is needed than iterative solver (in some large problems it makes it impossible to use direct solver)
+  * Slower than iterative solver
+  * More memory and computational cost is needed than iterative solver (in some large problems it makes it impossible to use direct solver)
 
 Conjugate Gradient Solver (Iterative)
 * pros
-* * Faster than direct solver
-* * less computational cost
+  * Faster than direct solver
+  * less computational cost
 * cons
-* * Less accuracy
-* * analyzing structure for any load case takes same amount of time
+  * Less accuracy
+  * analyzing structure for any load case takes same amount of time
 
 Please have a look at [Performance of BriefFiniteElement.NET] to see more information about speed of solvers in action.
