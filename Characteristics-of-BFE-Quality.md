@@ -10,6 +10,7 @@ Then other features are added, so the basement is designed for a simple library,
 
 # Usability
 > Users should be able to learn and use a system easily.
+
 This library can be used from other .NET programming languages. So for using this library you need a .NET IDE,
 
 About learn there are three major resources:
@@ -25,6 +26,7 @@ About learn there are three major resources:
 
 # Efficiency
 > The less resource a piece of software uses, the better. Processor, memory and disk space usage should be minimized.
+
 This library is very efficient. overall size of .dll file is less than 250KB, also for most resource consuming task, which is solving linear equation system, it uses advanced and state of the art methods from CSparse.NET library. Also using other libraries, like MKL and leveraging CUDA is under development.
 
 **Overall Score: 8 out of 10**
@@ -38,38 +40,43 @@ The base system is highly reliable, but there are some features who are not full
 # Integrity
 > Security should be taken into account. Our software should let attackers access unauthorized resources.
 Also, data validation is important so that bad data can’t be saved into the system.
+
 There is nothing with security in this library
 
 # Adaptability
 > A system that can be used without modification for different situations it’s good.
+
 It is all .NET managed code, also targets netstandard2 and dotnet 4.5 up. and only use BCL library and one external library (CSparse.NET), so it must be considered as adoptable i think
 
 
 # Accuracy
 
 > The accuracy of its outputs is good. This measures if the software outputs the right results for users.
+
 The output is extensive. nodal displacements, element's internal forces etc. are easily available.
 
 # Robustness
 
 > If a system is still working after getting invalid inputs and stressful environmental conditions, then it’s good for our system.
+
 well the library is 
-## Overall Score: X out of 10
 
 # Maintainability
 
 > The ease in which an existing system can be changed is important. The easier that we can make changes, the better.
 
+this is open source but you need to understand relation between classes in order to develop new sections.
 
-## Overall Score: X out of 10
 # Portability
 
 > A system that operates in different environments from which it’s originally designed makes it good.
+
 Fully portable, this is only 2-3 dll files which run on dotnet framework. so anywhere that .net runs, this library can be used.
 
 # Reusability
 
 > The more reusable parts that a piece of software has, the better. Using reusable parts means that we don’t have to reuse them from scratch.
+
 It is only usable for static and linear analysis for now
 
 # Readability
@@ -81,10 +88,12 @@ Some parts of code is complicated code (for example EulerBernoullyBeamHelper) , 
 # Testability
 
 > Making our software system testable is critical. If our code is easy to write unit tests for, then that’s good.
+
  mmmm.
 
 # Understandability
 
 > The ability for us to understand our system in a global view or at the detailed code level is important. Easier to understand systems are more coherent.
+
 Since it is object oriented, then user who are familiar with FEM do understand it very well. Other users should find a prior knowledge about finite element
 
